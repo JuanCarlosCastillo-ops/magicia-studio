@@ -1,0 +1,10 @@
+{
+  "name": "MagicIA Studio",
+  "short_name": "MagicIA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6fbff",
+  "theme_color": "#2266ff",
+  "description": "Asistente académico artificial para crear paquetes docentes premium desde sílabos y materiales.",
+  "icons": []
+}

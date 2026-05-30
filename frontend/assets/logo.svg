@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="MagicIA">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2d1b69"/><stop offset="1" stop-color="#00b8d9"/></linearGradient></defs>
+  <path d="M28 10c11 13 16 26 17 40-12-7-25-7-38 0C9 34 16 21 28 10z" fill="#2d1b69"/><path d="M13 45c15-7 30-7 45 0" fill="none" stroke="#f4c257" stroke-width="5" stroke-linecap="round"/><path d="M46 10l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#f4c257"/><text x="72" y="43" font-family="Georgia,serif" font-size="38" font-weight="700" fill="url(#g)">MagicIA</text>
+</svg>

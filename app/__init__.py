@@ -1,0 +1,1 @@
+"""MagicIA Studio application package."""

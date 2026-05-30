@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MagicIA Studio · Asistente académico para profesores</title>
+  <meta name="description" content="MagicIA convierte sílabos, lecturas y materiales docentes en paquetes académicos premium: planificación, guías, tareas, rúbricas, avisos y documentos editables." />
+  <link rel="icon" type="image/svg+xml" href="/static/assets/favicon.svg" />
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="toast" class="toast" hidden></div>
+  <div id="loading" class="loading" hidden>
+    <div class="loading-card">
+      <img src="/static/assets/logo.svg" alt="MagicIA" class="loading-logo" />
+      <div class="loading-mark">✦</div>
+      <h3>Merlino está preparando su paquete docente</h3>
+      <p id="loading-text">Leyendo material, ordenando objetivos y construyendo documentos listos para revisar.</p>
+      <div class="progress"><span></span></div>
+      <small>El profesor conserva criterio, edición y aprobación final.</small>
+    </div>
+  </div>
+
+  <main class="shell">
+    <section class="hero" id="home">
+      <div class="aura aura-one"></div><div class="aura aura-two"></div>
+      <nav class="topbar">
+        <a class="brand" href="#home" aria-label="MagicIA Studio">
+          <img src="/static/assets/logo.svg" alt="MagicIA" />
+          <span>Studio</span>
+        </a>
+        <div class="top-actions">
+          <button class="nav-btn" onclick="scrollToSection('method')">Cómo trabaja</button>
+          <button class="nav-btn" onclick="scrollToSection('deliverable-preview')">Entregables</button>
+          <button id="login-open" class="soft" onclick="goToLogin()">Entrar al estudio</button>
+        </div>
+      </nav>
+
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Asistente académico artificial para profesores universitarios</p>
+          <h1>Suba su sílabo. MagicIA le devuelve un curso listo para enseñar.</h1>
+          <p class="subtitle">Plan maestro, guías docentes, guías de estudiante, tareas, rúbricas, avisos, banco de preguntas, plantillas de notas y documentos editables. Una experiencia limpia, didáctica y segura.</p>
+          <div class="hero-actions">
+            <button class="primary" onclick="goToLogin()">Crear mi paquete docente</button>
+            <button class="ghost" onclick="scrollToSection('method')">Ver el flujo</button>
+          </div>
+          <div class="trust-strip" aria-label="Promesas principales">
+            <span>✓ Usa sus materiales reales</span>
+            <span>✓ DOCX + HTML + CSV</span>
+            <span>✓ Sin mostrar código</span>
+            <span>✓ Notas con aprobación humana</span>
+          </div>
+        </div>
+        <aside class="mascot-stage" aria-label="Merlino, mascota de MagicIA">
+          <img src="/static/assets/merlino.svg" alt="Merlino, asistente académico de MagicIA" />
+          <div class="floating-card lesson"><b>Clase lista</b><span>objetivo · actividad · evaluación</span></div>
+          <div class="floating-card quality"><b>Calidad 90+</b><span>antes de compartir</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="method" class="method-section">
+      <div class="section-head">
+        <p class="eyebrow">Diseñado para docentes reales</p>
+        <h2>Un flujo sencillo: cargar, orientar, generar y descargar.</h2>
+        <p>MagicIA no le muestra una consola. Le muestra un estudio guiado, como si tuviera un equipo pedagógico organizando el curso por usted.</p>
+      </div>
+      <div class="promise-grid">
+        <article><span>01</span><h3>Fuentes</h3><p>Suba sílabos, capítulos, lecturas, guías anteriores o bibliografía. El sistema extrae texto y lo usa como contexto.</p></article>
+        <article><span>02</span><h3>Estrategia</h3><p>Elija estilo aplicado, investigativo, intensivo o premium para que la salida tenga intención didáctica.</p></article>
+        <article><span>03</span><h3>Agentes</h3><p>Planificación, materiales, evaluación, comunicación, calidad y auditoría trabajan en secuencia.</p></article>
+        <article><span>04</span><h3>Entrega</h3><p>Descargue documentos editables, tablas para Excel y guías semanales listas para adaptar.</p></article>
+      </div>
+    </section>
+
+    <section id="deliverable-preview" class="preview-section">
+      <div class="document-preview">
+        <div class="doc-header"><span></span><span></span><span></span></div>
+        <h3>Paquete docente premium</h3>
+        <div class="line wide"></div><div class="line"></div><div class="line short"></div>
+        <div class="mini-table"><span>Semana</span><span>Tema</span><span>Resultado</span><b>1</b><b>Fundamentos</b><b>Aplicación con evidencia</b><b>2</b><b>Caso guiado</b><b>Decisión defendible</b></div>
+      </div>
+      <div class="preview-copy">
+        <p class="eyebrow">Lo que recibe el profesor</p>
+        <h2>Documentos que parecen trabajo humano serio, no texto improvisado.</h2>
+        <ul class="check-list">
+          <li>Plan semanal con resultado de aprendizaje y pregunta esencial.</li>
+          <li>Guía docente con guion de clase, errores comunes y cierre.</li>
+          <li>Guía del estudiante con ideas clave, práctica y mini evaluación.</li>
+          <li>Tareas con instrucciones entendibles y rúbricas que suman 100 puntos.</li>
+          <li>Reporte de calidad y fuentes usadas para revisión.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="login" class="login-card">
+      <div>
+        <p class="eyebrow">Acceso piloto</p>
+        <h2>Entre al estudio docente</h2>
+        <p class="muted">Para enviar a profesores: cree usuarios propios. Para probar ahora, use el acceso demo incluido.</p>
+      </div>
+      <div class="login-panel">
+        <label>Correo</label><input id="email" value="profesor@edupilot.local" placeholder="correo institucional" autocomplete="username" />
+        <label>Contraseña</label><input id="password" type="password" value="Profe12345!" placeholder="contraseña" autocomplete="current-password" />
+        <button class="primary" onclick="login()">Entrar al estudio</button>
+        <button class="soft full" onclick="demoLogin()">Probar como profesor demo</button>
+      </div>
+    </section>
+
+    <section id="teacher-app" class="studio" hidden>
+      <header class="studio-top">
+        <div class="mini-brand"><img src="/static/assets/logo.svg" alt="MagicIA" /><div><b>Estudio Docente</b><small id="user-role">profesor</small></div></div>
+        <div class="status-pill"><span></span> Modo seguro: revisión docente activa</div>
+        <button class="text-btn" onclick="logout()">Salir</button>
+      </header>
+
+      <nav class="stepper" aria-label="Pasos de creación">
+        <button class="step-link active" data-step="dashboard" onclick="showStep('dashboard')"><b>Inicio</b><span>mis cursos</span></button>
+        <button class="step-link" data-step="course" onclick="showStep('course')"><b>1</b><span>curso</span></button>
+        <button class="step-link" data-step="sources" onclick="showStep('sources')"><b>2</b><span>materiales</span></button>
+        <button class="step-link" data-step="style" onclick="showStep('style')"><b>3</b><span>estilo</span></button>
+        <button class="step-link" data-step="generate" onclick="showStep('generate')"><b>4</b><span>crear</span></button>
+        <button class="step-link" data-step="deliverables" onclick="showStep('deliverables')"><b>5</b><span>entrega</span></button>
+      </nav>
+
+      <section class="studio-main">
+        <section id="step-dashboard" class="view-panel">
+          <div class="panel-head">
+            <div><p class="eyebrow">Inicio</p><h2>Hola, <span id="user-name">profesor</span>. ¿Qué curso quiere liberar hoy?</h2><p class="muted">Cree un paquete nuevo o abra una entrega generada.</p></div>
+            <button class="primary" onclick="showStep('course')">Crear curso nuevo</button>
+          </div>
+          <div id="course-list" class="course-list"></div>
+          <div class="quiet-box"><b>Regla MagicIA:</b> el sistema prepara borradores premium. El docente revisa, ajusta nombres/fechas y aprueba antes de usar oficialmente.</div>
+        </section>
+
+        <section id="step-course" class="view-panel" hidden>
+          <div class="panel-head"><div><p class="eyebrow">Paso 1</p><h2>Describa el curso con suficiente contexto</h2><p class="muted">Mientras más claro el objetivo, más útil será el paquete.</p></div></div>
+          <div class="form-grid">
+            <div class="form-card span-2">
+              <label>Nombre del curso</label><input id="title" value="Sistemas Eléctricos de Potencia I" />
+              <div class="form-row"><div><label>Institución</label><input id="institution" value="Universidad Piloto" /></div><div><label>Docente</label><input id="teacher" value="Profesor Piloto" /></div></div>
+              <div class="form-row"><div><label>Duración</label><input id="weeks" type="number" value="8" min="1" max="32" /></div><div><label>Nivel</label><select id="level"><option value="universidad">Universidad</option><option value="instituto">Instituto</option><option value="colegio">Colegio</option></select></div></div>
+              <label>Propósito del curso</label><textarea id="course-purpose" rows="3">Que el estudiante comprenda la operación básica de sistemas eléctricos de potencia y pueda defender decisiones técnicas con evidencia.</textarea>
+              <label>Temas, unidades u objetivos principales</label><textarea id="syllabus" rows="10">Introducción al sistema eléctrico de potencia
+Generación, transmisión y distribución
+Flujo de potencia básico
+Protecciones eléctricas
+Confiabilidad y operación
+Análisis de casos reales
+Proyecto aplicado con datos eléctricos
+Presentación final y retroalimentación</textarea>
+            </div>
+            <div class="form-card mentor-card">
+              <div class="tiny-mascot">✦</div>
+              <h3>Consejo de Merlino</h3>
+              <p>No pegue solo títulos. Agregue propósito, perfil del estudiante, tipo de evaluación y cualquier restricción importante.</p>
+              <label>Perfil del estudiante</label><textarea id="audience" rows="6">Estudiantes universitarios de ingeniería eléctrica con bases de circuitos, máquinas eléctricas y análisis técnico inicial.</textarea>
+              <label>Horas por semana</label><input id="hours-week" type="number" value="4" min="1" max="20" />
+              <label>Evaluación deseada</label><select id="assessment-style"><option value="casos aplicados y rúbricas">Casos aplicados y rúbricas</option><option value="proyecto integrador">Proyecto integrador</option><option value="quices frecuentes">Quices frecuentes</option><option value="seminario investigativo">Seminario investigativo</option></select>
+            </div>
+          </div>
+          <div class="panel-actions"><button class="primary" onclick="showStep('sources')">Continuar a materiales</button></div>
+        </section>
+
+        <section id="step-sources" class="view-panel" hidden>
+          <div class="panel-head"><div><p class="eyebrow">Paso 2</p><h2>Suba el material que quiere que MagicIA entienda</h2><p class="muted">PDF, DOCX, TXT, MD o CSV. Use sílabo oficial, capítulos, guías, lecturas o rúbricas antiguas.</p></div></div>
+          <div class="upload-stage">
+            <label class="dropzone" for="source-files">
+              <div class="drop-icon">↥</div><h3>Seleccionar archivos</h3><p>El contenido extraído se usa como fuente para plan, guías, tareas y rúbricas.</p>
+              <input id="source-files" type="file" multiple accept=".pdf,.docx,.txt,.md,.csv" onchange="renderSelectedFiles()" />
+            </label>
+            <div class="source-side">
+              <h3>Archivos seleccionados</h3>
+              <div id="selected-files" class="file-list">Todavía no hay archivos seleccionados.</div>
+              <label>Instrucciones especiales para MagicIA</label>
+              <textarea id="source-notes" rows="7">Priorizar explicaciones claras, actividades aplicadas, ejemplos con criterio profesional y evaluaciones que midan evidencia, no memoria.</textarea>
+            </div>
+          </div>
+          <div class="panel-actions"><button class="soft" onclick="showStep('course')">Atrás</button><button class="primary" onclick="showStep('style')">Continuar</button></div>
+        </section>
+
+        <section id="step-style" class="view-panel" hidden>
+          <div class="panel-head"><div><p class="eyebrow">Paso 3</p><h2>Elija la intención pedagógica</h2><p class="muted">MagicIA cambia el tono y la profundidad según el estilo de enseñanza.</p></div></div>
+          <div class="preference-grid">
+            <label class="preference selected"><input type="radio" name="teaching-style" value="aplicado" checked><b>Aplicado</b><span>Casos, práctica guiada y evidencia observable.</span></label>
+            <label class="preference"><input type="radio" name="teaching-style" value="investigativo"><b>Investigativo</b><span>Lectura crítica, discusión y producción académica.</span></label>
+            <label class="preference"><input type="radio" name="teaching-style" value="intensivo"><b>Intensivo</b><span>Clases compactas, ejercicios y evaluación rápida.</span></label>
+            <label class="preference"><input type="radio" name="teaching-style" value="premium"><b>Premium</b><span>Guiones completos, recursos robustos y mayor detalle.</span></label>
+          </div>
+          <div class="form-card mt"><label>Nivel de profundidad del paquete</label><select id="deliverable-depth"><option value="premium completo">Premium completo</option><option value="rápido y accionable">Rápido y accionable</option><option value="investigativo extendido">Investigativo extendido</option></select></div>
+          <div class="panel-actions"><button class="soft" onclick="showStep('sources')">Atrás</button><button class="primary" onclick="showStep('generate')">Continuar</button></div>
+        </section>
+
+        <section id="step-generate" class="view-panel" hidden>
+          <div class="launch-card">
+            <img src="/static/assets/merlino.svg" alt="Merlino" />
+            <div class="launch-copy">
+              <p class="eyebrow">Paso 4</p><h2>Crear entrega docente premium</h2>
+              <p>MagicIA leerá las fuentes, organizará el curso, generará documentos, aplicará revisión de calidad y preparará el ZIP final.</p>
+              <div class="deliverable-promises"><span>Plan maestro</span><span>Guías docentes</span><span>Guía estudiante</span><span>Tareas</span><span>Rúbricas</span><span>Avisos</span><span>DOCX</span><span>ZIP</span></div>
+              <button class="primary big" onclick="createAndGenerate()">Generar paquete docente</button>
+              <p class="muted small">Con OPENAI_API_KEY activada, puede usar IA externa para elevar profundidad. Sin API, opera con plantillas locales de alta calidad.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="step-deliverables" class="view-panel" hidden>
+          <div class="panel-head">
+            <div><p class="eyebrow">Paso 5</p><h2>Entrega lista para revisar, adaptar y compartir</h2><p class="muted">Revise en web y descargue el paquete editable. No hay código ni JSON para el profesor.</p></div>
+            <div class="panel-actions inline"><button class="gold" onclick="downloadTeacherPack()">Descargar ZIP docente</button></div>
+          </div>
+          <div id="result-summary" class="summary-panel empty">Genere un paquete para ver resultados.</div>
+          <div class="deliverable-tabs">
+            <button class="tab active" data-tab="overview" onclick="switchTab('overview')">Resumen</button>
+            <button class="tab" data-tab="plan" onclick="switchTab('plan')">Plan maestro</button>
+            <button class="tab" data-tab="lessons" onclick="switchTab('lessons')">Guías</button>
+            <button class="tab" data-tab="assignments" onclick="switchTab('assignments')">Tareas y rúbricas</button>
+            <button class="tab" data-tab="announcements" onclick="switchTab('announcements')">Avisos</button>
+            <button class="tab" data-tab="quality" onclick="switchTab('quality')">Calidad</button>
+          </div>
+          <div id="tab-overview" class="tab-panel"></div>
+          <div id="tab-plan" class="tab-panel" hidden></div>
+          <div id="tab-lessons" class="tab-panel" hidden></div>
+          <div id="tab-assignments" class="tab-panel" hidden></div>
+          <div id="tab-announcements" class="tab-panel" hidden></div>
+          <div id="tab-quality" class="tab-panel" hidden></div>
+        </section>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <span>MagicIA Studio v1.0 · Motor académico v1.7</span>
+      <span>El profesor enseña. MagicIA prepara, ordena y documenta.</span>
+    </footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: magicia-studio
+    env: python
+    buildCommand: python -m pip install --upgrade pip && python -m pip install -e . && python scripts/init_db.py && python scripts/seed_demo.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_NAME
+        value: MagicIA Studio
+      - key: ENV
+        value: pilot
+      - key: SECRET_KEY
+        sync: false
+      - key: EDUPILOT_DRY_RUN
+        value: "true"
+      - key: DEFAULT_LMS_CONNECTOR
+        value: no_lms
+      - key: DATABASE_PATH
+        value: /tmp/edupilot.sqlite3
+      - key: INITIAL_ADMIN_EMAIL
+        value: admin@edupilot.local
+      - key: INITIAL_ADMIN_PASSWORD
+        sync: false
